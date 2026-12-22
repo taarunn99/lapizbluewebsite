@@ -61,6 +61,8 @@ interface Base {
 export interface TieredArea extends Base {
   model: 'tiered_area';
   tiers: CalcTier[];
+  /** What the rows are, when they are not trowels: "Surface", "Substrate". */
+  tiersLabel?: string;
   /** Index into `tiers`. The sheet's own recommendation, never the cheapest. */
   defaultTier: number;
   /** Omitted when the product is a single coat product. */
@@ -76,6 +78,12 @@ export interface ThicknessArea extends Base {
   ratePerMm: number;
   ratePerMmMax?: number;
   thickness: { min: number; max: number; default: number };
+  /**
+   * Offer a second way in, for a repair pocket measured as a volume rather
+   * than an area and a depth. One square metre at one millimetre is one
+   * litre, so the same rate serves both: a cubic metre is 1000 litres.
+   */
+  byVolume?: { label: string; defaultM3: number; hint?: string };
 }
 
 /**

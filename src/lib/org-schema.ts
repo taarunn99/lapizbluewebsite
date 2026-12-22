@@ -145,7 +145,7 @@ export function organizationNode(opts: { brand?: { name: string; url?: string } 
     image: LOGO_URL,
     description:
       "Construction chemicals and building materials distributor in the UAE since 2020, authorised for Mapei, Kerakoll, Weber, Laticrete, Pidilite Puma, Profilpas, AkzoNobel Dulux and FILA, with branches in Dubai, Abu Dhabi and Sharjah.",
-    award: "Outstanding Construction Material Wholesaler, 2026 Dubai Local Awards (DXB Local)",
+    award: "Outstanding Construction Material Wholesaler, 2026 Dubai Local Awards (DXB Picks)",
     foundingDate: "2020",
     numberOfEmployees: { "@type": "QuantitativeValue", value: 21 },
     address: BRANCHES.map(postalAddress),

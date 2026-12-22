@@ -59,10 +59,10 @@ const aboutJsonLd = {
       '@id': 'https://www.lapizblue.com/#organization',
       name: 'Lapiz Blue',
       url: 'https://www.lapizblue.com',
-      award: 'Outstanding Construction Material Wholesaler, 2026 Dubai Local Awards (DXB Local)',
+      award: 'Outstanding Construction Material Wholesaler, 2026 Dubai Local Awards (DXB Picks)',
       subjectOf: {
         '@type': 'WebPage',
-        url: 'https://dxblocal.ae/awards/2026/lapiz-blue-general-trading-llc-dubai-branch-t4ucalw',
+        url: 'https://dxbpicks.com/winners/lapiz-blue-general-trading',
         name: 'Lapiz Blue General Trading LLC: Outstanding Construction Material Wholesaler, 2026 Dubai Local Awards',
       },
     },
