@@ -449,7 +449,7 @@ export default function Hero() {
                 We're a leading force in the Building Materials Industry, known not just for the products we offer - but the trust we build along the way. Our work begins with people, grows through partnerships, and is rooted in performance.
               </p>
               <p className="font-outfit font-light text-white text-sm xl:text-lg leading-snug mt-4">
-                <a href="https://dxblocal.ae/awards/2026/lapiz-blue-general-trading-llc-dubai-branch-t4ucalw" target="_blank" rel="noopener" className="underline underline-offset-4 decoration-white/60 hover:decoration-white">
+                <a href="https://dxbpicks.com/winners/lapiz-blue-general-trading" target="_blank" rel="noopener" className="underline underline-offset-4 decoration-white/60 hover:decoration-white">
                   Lapiz Blue General Trading LLC is a winner of Outstanding Construction Material Wholesaler in the 2026 Dubai Local Awards.
                 </a>
               </p>
@@ -557,7 +557,7 @@ export default function Hero() {
                   We're a leading force in the Building Materials Industry, known not just for the products we offer - but the trust we build along the way. Our work begins with people, grows through partnerships, and is rooted in performance.
                 </p>
                 <p className="font-outfit font-light text-white text-sm sm:text-base leading-relaxed mt-4">
-                  <a href="https://dxblocal.ae/awards/2026/lapiz-blue-general-trading-llc-dubai-branch-t4ucalw" target="_blank" rel="noopener" className="underline underline-offset-4 decoration-white/60">
+                  <a href="https://dxbpicks.com/winners/lapiz-blue-general-trading" target="_blank" rel="noopener" className="underline underline-offset-4 decoration-white/60">
                     Lapiz Blue General Trading LLC is a winner of Outstanding Construction Material Wholesaler in the 2026 Dubai Local Awards.
                   </a>
                 </p>

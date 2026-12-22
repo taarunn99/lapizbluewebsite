@@ -5,10 +5,10 @@ import Link from "next/link";
 import { motion, useInView, useReducedMotion } from "framer-motion";
 
 // 2026 Dubai Local Awards, Outstanding Construction Material Wholesaler.
-// Every figure below is taken from the public award page and the DXB Local
-// profile (ratings sourced from Google Maps as of 1 November 2026).
+// Every figure below is taken from the public award page and the DXB Picks
+// profile, formerly DXB Local (ratings sourced from Google Maps as of 1 November 2026).
 const AWARD_URL =
-  "https://dxblocal.ae/awards/2026/lapiz-blue-general-trading-llc-dubai-branch-t4ucalw";
+  "https://dxbpicks.com/winners/lapiz-blue-general-trading";
 const RATING = 4.7;
 const REVIEWS = 179;
 const DISTRIBUTION = [
@@ -330,7 +330,7 @@ export function AwardSection() {
               rel="noopener"
               className="group mt-8 inline-flex items-center gap-3 rounded-full bg-[#F3DFC1] text-[#161925] font-manrope font-semibold text-base sm:text-lg px-6 py-3.5 hover:bg-white transition-colors"
             >
-              See the award on DXB Local
+              See the award on DXB Picks
               <span aria-hidden="true" className="transition-transform group-hover:translate-x-1">→</span>
             </a>
           </div>
@@ -371,7 +371,7 @@ function Rosette({ show, reduceMotion, onTap }: { show: boolean; reduceMotion: b
         transition={reduceMotion ? undefined : { duration: 6, repeat: Infinity, ease: "easeInOut", delay: 1.2 }}
         whileHover={{ scale: 1.04 }}
         whileTap={{ scale: 0.97 }}
-        title="Open our award page on DXB Local"
+        title="Open our award page on DXB Picks"
       >
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
