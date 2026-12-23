@@ -253,11 +253,16 @@ export function AwardSection() {
               form, no fee and no judging panel, only what customers wrote.
             </p>
 
-            {/* Verified against the DXB Local category winners page on 16 Nov 2026, which
-                listed Lapiz Blue and no other wholesaler. Dated deliberately: other
-                nominees could accept later, and this claim must stay true if they do. */}
+            {/* Re-verified 23 Dec 2026 against https://dxbpicks.com/dubai-local-awards, the
+                single winners list that replaced the old per category pages. All 24 winners
+                carry 24 different categories, one winner each, and Lapiz Blue holds
+                Construction Material Wholesaler alone. Closest neighbour is Star Crafters
+                Building Materials Trading, which accepted Outstanding Building Materials
+                Supplier on 1 Dec 2026: a separate category, so this line stays true.
+                Dated deliberately, because a later acceptance could change it. Recheck that
+                list before reusing the claim anywhere else. */}
             <p className="font-manrope text-[#F3DFC1] text-base sm:text-lg mt-4 max-w-[52ch]">
-              As of November 2026, Lapiz Blue is the only construction material wholesaler named in
+              As of December 2026, Lapiz Blue is the only construction material wholesaler named in
               the 2026 Dubai Local Awards.
             </p>
           </div>
