@@ -264,17 +264,55 @@ export default function SiteFooter() {
             <span className="mx-2 text-white/25">|</span>
             <Link href="/terms" className="hover:text-white">Terms and Conditions</Link>
           </p>
-          <p>
-            Lapiz Group of Companies:{" "}
-            <a href="https://www.gcbuae.com" target="_blank" rel="noopener" className="underline-offset-2 hover:text-white hover:underline">Global Classic</a>
-            <span className="text-white/50"> (marble, quartz and terrazzo slabs, Sharjah)</span>
-            <span className="mx-2 text-white/25">|</span>
-            <a href="https://www.60newton.com" target="_blank" rel="noopener" className="underline-offset-2 hover:text-white hover:underline">Sixty Newton</a>
-            <span className="text-white/50"> (specialist applicators, Dubai)</span>
-          </p>
+          <div className="flex items-center gap-4">
+            <p>
+              Lapiz Group of Companies:{" "}
+              <a href="https://www.gcbuae.com" target="_blank" rel="noopener" className="underline-offset-2 hover:text-white hover:underline">Global Classic</a>
+              <span className="text-white/50"> (marble, quartz and terrazzo slabs, Sharjah)</span>
+              <span className="mx-2 text-white/25">|</span>
+              <a href="https://www.60newton.com" target="_blank" rel="noopener" className="underline-offset-2 hover:text-white hover:underline">Sixty Newton</a>
+              <span className="text-white/50"> (specialist applicators, Dubai)</span>
+            </p>
+            <AwardMark />
+          </div>
         </div>
       </div>
     </footer>
+  );
+}
+
+/**
+ * The award, as one small circle at the end of the legal row.
+ *
+ * DXB Picks asked for the award link in the footer. The footer is on every
+ * page, so anything with words in it would repeat about a thousand times and
+ * read as an ad; a 28 px ring with a rosette glyph says the same thing once
+ * and stays quiet. It sits at 45 percent and comes up to full on hover or
+ * keyboard focus, the same restraint as the brand logos above it.
+ *
+ * `nofollow` is deliberate. The award page is reached editorially from /about
+ * and the home page, where the link is earned by the sentence around it. This
+ * one repeats sitewide and the arrangement carries an advertising credit and a
+ * listing in return, which is consideration, so the link is marked rather than
+ * counted. The href is unchanged either way, so their badge check still finds it.
+ */
+const AWARD_URL = "https://dxbpicks.com/winners/lapiz-blue-general-trading";
+
+function AwardMark() {
+  return (
+    <a
+      href={AWARD_URL}
+      target="_blank"
+      rel="noopener nofollow"
+      title="Outstanding Construction Material Wholesaler, 2026 Dubai Local Awards"
+      aria-label="Outstanding Construction Material Wholesaler, 2026 Dubai Local Awards. Opens the award page on DXB Picks."
+      className="group/award inline-flex h-7 w-7 shrink-0 items-center justify-center rounded-full border border-white/20 text-white/45 transition-[color,border-color,background-color] duration-300 hover:border-white/45 hover:bg-white/5 hover:text-white focus-visible:border-white/45 focus-visible:text-white focus-visible:outline-none"
+    >
+      <svg viewBox="0 0 24 24" className="h-[15px] w-[15px]" fill="none" stroke="currentColor" strokeWidth={1.6} strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+        <circle cx="12" cy="9" r="5.25" />
+        <path d="M9.1 13.4 7.9 20l4.1-2.1 4.1 2.1-1.2-6.6" />
+      </svg>
+    </a>
   );
 }
 
